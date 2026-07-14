@@ -1,0 +1,26 @@
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Java/Maven build output
+**/target/
+*.class
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# Logs, archives, and temporary files
+*.log
+*.zip
+*.tmp
+
+# Railway local project metadata
+.railway/
